@@ -1,0 +1,6 @@
+/media/veracrypt3/MoneroKeyUtils/spendkey/CMakeFiles/spendkey.dir
+/media/veracrypt3/MoneroKeyUtils/spendkey/CMakeFiles/edit_cache.dir
+/media/veracrypt3/MoneroKeyUtils/spendkey/CMakeFiles/rebuild_cache.dir
+/media/veracrypt3/MoneroKeyUtils/spendkey/src/CMakeFiles/myxrm.dir
+/media/veracrypt3/MoneroKeyUtils/spendkey/src/CMakeFiles/edit_cache.dir
+/media/veracrypt3/MoneroKeyUtils/spendkey/src/CMakeFiles/rebuild_cache.dir

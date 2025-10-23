@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/amd64-64-24k.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/amd64-64-24k.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/consts.s.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/consts.s.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_getparity.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_getparity.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_invert.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_invert.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_iseq.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_iseq.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_neg.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_neg.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_pack.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_pack.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_pow2523.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_pow2523.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_setint.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_setint.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_unpack.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/fe25519_unpack.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/ge25519_add.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/ge25519_add.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/ge25519_double.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/ge25519_double.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/ge25519_pack.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/ge25519_pack.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/ge25519_scalarmult_base.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/ge25519_scalarmult_base.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/ge25519_unpackneg.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/ge25519_unpackneg.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/sc25519_from32bytes.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/sc25519_from32bytes.c.o.d"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/sc25519_window4.c.o"
+  "CMakeFiles/monero-crypto-amd64-64-24k.dir/media/veracrypt3/MoneroKeyUtils/monero/external/supercop/crypto_sign/ed25519/amd64-64-24k/sc25519_window4.c.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/monero-crypto-amd64-64-24k.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
