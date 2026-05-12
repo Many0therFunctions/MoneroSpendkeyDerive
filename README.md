@@ -24,7 +24,7 @@ the good news is.. it compiles! And it works as far as spend key to seed phrase!
 
 ./spendkey -s [YourPrivateKeyHere]
 
-## TODO:
+## TODO (UPDATED 5/11/2026): DISREGARD THE BELOW. AFTER MUCH THOUGHT AND CONSIDERATION, A BLOCKCHAIN-AGNOSTIC METHOD FOR BRAIN WALLETS IS BEING DEVELOPED.
 - Windows support?
 - GUI. Because having to erase your private key from history everytime you run this command really really sucks.
 - Really why the hell was this not a GUI program? What is it linux devs and cmdline tools???
